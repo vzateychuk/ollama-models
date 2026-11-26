@@ -15,6 +15,8 @@ PARAMETER num_predict 4096
 ```bash
 ollama create granite4.2:3b-8k -f granite4.2:3b-8k.Modelfile
 ollama create ornith-1.5:9b-16k -f ornith-1.5:9b-16k.Modelfile
+ollama create inkling-2-mini:32k -f inkling-2-mini-32k.Modelfile
+
 
 
 ```

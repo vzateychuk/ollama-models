@@ -1,0 +1,4 @@
+FROM inkling-2-mini:latest
+PARAMETER num_ctx 32768
+PARAMETER num_predict 8192
+
