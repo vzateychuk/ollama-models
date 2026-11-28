@@ -16,9 +16,8 @@ PARAMETER num_predict 4096
 ollama create granite4.2:3b-8k -f granite4.2:3b-8k.Modelfile
 ollama create ornith-1.5:9b-16k -f ornith-1.5:9b-16k.Modelfile
 ollama create inkling-2-mini:32k -f inkling-2-mini-32k.Modelfile
-
-
-
+ollama create inkling-2-mini:16k -f inkling-2-mini-16k.Modelfile
+ollama create inkling-2-mini:8k -f inkling-2-mini-8k.Modelfile
 ```
 
 Команда создаст модель с контекстным окном нужного размера

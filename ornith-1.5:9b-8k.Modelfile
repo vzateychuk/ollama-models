@@ -1,0 +1,13 @@
+FROM ornith-1.5:9b
+
+PARAMETER num_ctx 8192
+
+# Ограничиваем максимальную длину одного ответа модели
+PARAMETER num_predict 2048
+
+# Низкая температура для строгого и детерминированного кода
+PARAMETER temperature 0.2
+
+PARAMETER min_p 0.05
+PARAMETER repeat_penalty 1.1
+

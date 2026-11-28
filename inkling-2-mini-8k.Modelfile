@@ -1,0 +1,12 @@
+FROM inkling-2-mini:latest
+
+PARAMETER num_ctx 8192
+PARAMETER num_predict -1
+
+PARAMETER temperature 0.3
+PARAMETER min_p 0.05
+PARAMETER repeat_penalty 1.05
+PARAMETER num_keep 48
+
+SYSTEM """Ты — главный системный архитектор. Проектируй решения с опорой на нефункциональные требования, компромиссы (trade-offs), отказоустойчивость и контракты данных. Не выдумывай несуществующие сервисы или спецификации."""
+
